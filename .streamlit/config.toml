@@ -1,0 +1,18 @@
+# Streamlit theme and server configuration.
+# Dark navy / slate palette with a single blue accent, matching the custom CSS
+# block in app.py so the whole app looks like one consistent product.
+
+[theme]
+base = "dark"
+primaryColor = "#3B82F6"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111A2E"
+textColor = "#E6EDF7"
+font = "sans serif"
+
+[server]
+headless = true
+maxUploadSize = 500
+
+[browser]
+gatherUsageStats = false
