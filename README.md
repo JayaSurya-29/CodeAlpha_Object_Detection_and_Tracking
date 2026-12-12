@@ -322,7 +322,7 @@ Run through these after installation:
 
 ## Author & Acknowledgement
 
-- **Author:** _Your Name_  (GitHub: [@JayaSurya-29](https://github.com/JayaSurya-29))
+- **Author:** Paravada Jaya Surya (GitHub: [@JayaSurya-29](https://github.com/JayaSurya-29))
 - **Acknowledgement:** Built for the **CodeAlpha AI Internship** program.
 
 > Update the author name above before publishing.
